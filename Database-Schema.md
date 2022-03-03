@@ -38,7 +38,7 @@
 |         review          |        varchar       |       not null      |
 |         rating          |        integer       |       not null      |
 
-## `Followers`
+## `Follows`
 |       column name       |       datatype       |       details       |
 |       -----------       |       --------       |       -------       |
 |           id            |        integer       |     not null, PK    |
