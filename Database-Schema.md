@@ -20,6 +20,7 @@
 |         country         |      varchar(50)     |       not null      |
 |          price          |        decimal       |       not null      |
 |         rating          |        decimal       |       not null      |
+|         category        |      varchar(50)     |       not null      |
 |           date          |         date         |       not null      |
 |        cancelled        |        boolean       |       not null      |
 
