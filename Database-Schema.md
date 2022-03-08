@@ -34,6 +34,7 @@
 |       column name       |       datatype       |       details       |
 |       -----------       |       --------       |       -------       |
 |           id            |        integer       |     not null, PK    |
+|         orderId         |        integer       |       not null      |
 |        ticketId         |        integer       |       not null      |
 |         userId          |        integer       |       not null      |
 |         amount          |        integer       |       not null      |
@@ -42,6 +43,7 @@
 |       column name       |       datatype       |       details       |
 |       -----------       |       --------       |       -------       |
 |           id            |        integer       |     not null, PK    |
+|          empty          |         string       |       -------       |
 
 ## `All Orders`
 |       column name       |       datatype       |       details       |
