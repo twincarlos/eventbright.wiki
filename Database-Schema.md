@@ -36,14 +36,14 @@
 |           id            |        integer       |     not null, PK    |
 |         orderId         |        integer       |       not null      |
 |        ticketId         |        integer       |       not null      |
-|         userId          |        integer       |       not null      |
 |         amount          |        integer       |       not null      |
 
 ## `Orders`
 |       column name       |       datatype       |       details       |
 |       -----------       |       --------       |       -------       |
 |           id            |        integer       |     not null, PK    |
-|          empty          |         string       |       -------       |
+|         userId          |        integer       |       not null      |
+|        eventId          |        integer       |       not null      |
 
 ## `All Orders`
 |       column name       |       datatype       |       details       |
