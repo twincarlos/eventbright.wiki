@@ -45,13 +45,6 @@
 |         userId          |        integer       |       not null      |
 |        eventId          |        integer       |       not null      |
 
-## `All Orders`
-|       column name       |       datatype       |       details       |
-|       -----------       |       --------       |       -------       |
-|           id            |        integer       |     not null, PK    |
-|         orderId         |        integer       |       not null      |
-|      orderDetailsId     |        integer       |       not null      |
-
 ## `Follows`
 |       column name       |       datatype       |       details       |
 |       -----------       |       --------       |       -------       |
